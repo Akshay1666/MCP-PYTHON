@@ -1,0 +1,24 @@
+[project]
+name = "mcp-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Akshay1666", email = "akshaychoudhary1666@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "asyncio>=4.0.0",
+    "fastmcp>=4.2.11",
+    "groq>=1.7.0",
+    "httpx>=0.29.0",
+    "pysocks>=1.7.1",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+mcp-python = "mcp_python:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
